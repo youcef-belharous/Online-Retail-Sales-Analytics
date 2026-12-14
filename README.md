@@ -43,9 +43,6 @@ The objective is to transform raw transaction data into meaningful business insi
    - Analyzed revenue by country and product.
    - Added interactive Country and Date Range filters.
 
-## Dashboard Preview
-
-![Online Retail Sales Dashboard](images/dashboard_overview.png)
 
 ## Repository Structure
 
