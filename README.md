@@ -1,48 +1,74 @@
 # Online Retail Sales Analytics
 
+**Data Analytics | Business Intelligence | Python | Power BI**
+
 ## Project Overview
 
-This project focuses on analyzing online retail transaction data to identify sales trends, product performance, and customer purchasing behavior.
+This project analyzes an online retail transaction dataset to identify sales trends, product performance, and customer purchasing behavior.
 
-The objective is to transform raw transaction data into meaningful business insights using Python and Microsoft Power BI.
+The objective is to transform raw transactional data into meaningful business insights through data preparation, exploratory data analysis, and interactive dashboard development.
+
+## Dashboard Preview
+
+![Online Retail Sales Analytics Dashboard](dashboard_overview.png)
 
 ## Dataset
 
 - **Source:** UCI Machine Learning Repository – Online Retail Dataset
 - **Period:** December 2010 – December 2011
-- **Original size:** 541,909 transactions
-- **Business domain:** Online Retail / E-commerce
+- **Original dataset:** 541,909 records
+- **Business domain:** E-commerce / Online Retail
 
 ## Tools & Technologies
 
-- Python
-- Pandas
-- Microsoft Power BI
-- Microsoft Excel
-- Jupyter Notebook / Google Colab
+- **Python:** Data analysis and preparation
+- **Pandas:** Data cleaning and manipulation
+- **Microsoft Power BI:** Interactive dashboards and data visualization
+- **Microsoft Excel:** Data inspection and handling
+- **Google Colab:** Python development environment
 
 ## Project Workflow
 
-1. **Data Preparation**
-   - Imported and explored the original dataset.
-   - Inspected missing values and data types.
-   - Created a Revenue column using Quantity × UnitPrice.
-   - Cleaned and prepared the data for analysis.
+### 1. Data Preparation
 
-2. **Exploratory Data Analysis**
-   - Analyzed monthly revenue trends.
-   - Identified top-performing products.
-   - Compared revenue across countries.
-   - Explored customer purchasing behavior.
-   - Performed customer segmentation based on historical revenue.
+- Imported and explored the original dataset.
+- Inspected missing values and data quality.
+- Created a Revenue column using Quantity × UnitPrice.
+- Prepared a cleaned dataset for further analysis.
+- Examined cancelled transactions and unusual sales records.
 
-3. **Dashboard Development**
-   - Built an interactive Power BI dashboard.
-   - Created KPI cards for Revenue, Orders, and Customers.
-   - Visualized monthly revenue and quantity sold.
-   - Analyzed revenue by country and product.
-   - Added interactive Country and Date Range filters.
+### 2. Exploratory Data Analysis (EDA)
 
+- Analyzed revenue development over time.
+- Identified top-performing products.
+- Compared sales performance across countries.
+- Investigated customer purchasing behavior.
+- Performed customer segmentation based on historical revenue.
+
+### 3. Power BI Dashboard
+
+Developed an interactive dashboard featuring:
+
+- Total Revenue
+- Total Orders
+- Total Customers
+- Monthly Revenue Trend
+- Monthly Quantity Sold
+- Revenue by Country
+- Top 10 Products by Revenue
+- Interactive Country and Date Range filters
+
+## Key Results
+
+Based on the prepared analytical dataset:
+
+| KPI | Result |
+|---|---:|
+| Total Revenue | £10.11M |
+| Total Orders | 21,901 |
+| Total Customers | 4,336 |
+
+*Revenue represents the sum of the Revenue field in the prepared dataset. It is not profit.*
 
 ## Repository Structure
 
@@ -51,31 +77,26 @@ Online-Retail-Sales-Analytics/
 │
 ├── Online_Retail_Analytics_Portfolio.pbix
 ├── online_retail_sales_analysis.ipynb
-├── online_retail_clean.csv
 ├── customer_analysis.csv
-│
-├── images/
-│   └── dashboard_overview.png
-│
+├── online_retail_clean.zip
+├── dashboard_overview.png
 └── README.md
 ```
 
-## Key Skills Demonstrated
+## Skills Demonstrated
 
 - Data Cleaning and Preparation
 - Exploratory Data Analysis (EDA)
+- Python Programming
 - Data Visualization
 - Business Intelligence
 - KPI Development
 - Customer Segmentation
 - Interactive Dashboard Design
+- Business Data Analysis
 
 ## Project Objective
 
-To demonstrate practical skills in data analytics and business intelligence by transforming transactional data into structured analysis and interactive business reporting.
+This project demonstrates practical skills in data analytics and business intelligence by transforming transactional retail data into structured analysis and interactive business reporting.
 
-## Dashboard Preview
-
-
-
-![Sales Analytics Dashboard](dashboard_overview.png)
+It represents a practical application of concepts relevant to Business Informatics, Data Analytics, and Business Intelligence.
