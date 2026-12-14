@@ -76,3 +76,9 @@ Online-Retail-Sales-Analytics/
 ## Project Objective
 
 To demonstrate practical skills in data analytics and business intelligence by transforming transactional data into structured analysis and interactive business reporting.
+
+## Dashboard Preview
+
+
+
+![Sales Analytics Dashboard](dashboard_overview.png)
